@@ -1,5 +1,14 @@
-# Qué es una condicional y sintáxis
+# Condicionales en python: qué son y sintáxis
 
-## Qué es
+Una condicional es una estructura de programación que nos permite ejecutar uno o distintos bloques de código en base a unas condiciones.
 
-### Sintáxis
+La sintáxis básica consiste en la palabra clave if seguida de la condición a cumplir, y de dos puntos. La siguiente línea nos indica el código a ejecutar si la condición se cumple, y deberá estar indentada (este término hace referencia a dejar espacio al comienzo de la línea).
+
+En este ejemplo a continuación, tenemos una variable llamada temperatura, y una condicional que comprueba si la variable es inferior a 25. Si la condición se cumple, nos imprimirá un texto advirtiéndonos de coger una chaqueta.
+```
+temperatura = 13
+
+if temperatura < 25:
+  print("Llévate una chaqueta que refresca")
+```
+
