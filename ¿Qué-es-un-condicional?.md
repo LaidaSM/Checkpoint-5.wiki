@@ -36,5 +36,48 @@ else:
 Por favor llévate una botella de agua
 ```
 
+## Elif
+
+Podemos añadir condiciones adicionales a través de la palabra clave **elif**, diminutivo de else if.
+
+En nuestro ejemplo, podemos añadir una condición que compruebe que el valor de la variable es superior a 40. El programa comprobará primero la primera condición, si no se cumple pasará a la segunda, y si tampoco se cumple pasará al apartado else.
+```
+if temperatura < 25:
+  print("Llévate una chaqueta que refresca")
+elif temperatura > 40:
+  print("Tú no sales, que te da una insolación")
+else:
+  print("Por favor llévate una botella de agua")
+```
+# Operadores de comparación
+
+Los operadores de comparación se introducen dentro de una condición para hacer las comparaciones entre los valores de la misma.
+La lista es la siguiente: 
+```
+ == Igual a 
+ != Diferente a
+ <> Expresa inequalidad pero está obsoleto
+ > Mayor que
+ >= Mayor o igual que
+ < Menor que
+ <= Menor o igual que
+```
+Los últimos cuatro operadores no podrán utilizarse para strings. A continuación un ejemplo sencillo de la utilización de cada uno.
+```
+if beneficios == 0:
+  print("Hemos llegado al punto de equilibrio")
+elif beneficios != 0:
+  print("Sabemos que no estamos en el punto de equilibrio")
+elif beneficios >= 0: 
+  print("Estamos al menos en el punto de equilibrio")
+elif beneficios > 0:
+  print("Estamos teniendo beneficios")
+elif beneficios <= 0:
+  print("Estamos como mucho en el punto de equilibrio")
+elif beneficios < 0:
+  print("Tenemos pérdidas")
+```
+La realidad es que técnicamente este ejemplo no funcionará correctamente, ya que todo valor diferente a 0 caerá en la segunda condición, y no pasará a comprobar las siguientes. Por eso es importante asegurarse de que las condiciones no se solaparán. O si queremos que se solapen, procurar que el orden de la condición que queramos priorizar sea anterior.
+
 
 
