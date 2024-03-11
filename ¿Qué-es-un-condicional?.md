@@ -79,5 +79,55 @@ elif beneficios < 0:
 ```
 La realidad es que técnicamente este ejemplo no funcionará correctamente, ya que todo valor diferente a 0 caerá en la segunda condición, y no pasará a comprobar las siguientes. Por eso es importante asegurarse de que las condiciones no se solaparán. O si queremos que se solapen, procurar que el orden de la condición que queramos priorizar sea anterior.
 
+## Operadores in y not in
+
+Los operadores **in** y **not in** ter permiten si un valor es o no parte de una colección. Estos operadores se conocen también como operadores de membresía.
+
+Vamos a verlo con un ejemplo muy sencillo:
+
+```
+letters = ["a", "b", "c", "d"]
+
+if "a" in letters:
+  print("There is an a")
+```
+Esto funcionaría también si la variable letters fuese un string:
+```
+letters = "abcd"
+
+if "a" in letters:
+  print("There is an a")
+```
+Ahora vamos a verlo con otro ejemplo. Este es el club de no Homers, y si no has crecido con los Simpson deberías saber que club de no HomerS significa que solo puede haber un Homer
+```
+#The no Homers club
+
+members = ['Lenny', 'Carl', 'Barney']
+new_member = 'Homer'
+
+if new_member != 'Homer':
+  members.append(new_member)
+  print('You are in, welcome to the club')
+elif new_member == 'Homer':
+  if 'Homer' in members:
+    print('Get out, we already have a Homer!')
+  elif 'Homer' not in members:
+    members.append(new_member)
+    print('Ok you are in, first Homer')
+
+print(members)
+```
+Así, tenemos una primera condición con la que cualquiera que no se llame Homer podrá entrar en el club, y su nombre será incluido en la lista de miembros.
+
+Pero si el nombre del nuevo miembro es Homer, el programa comprobará primero si ya hay un Homer en la lista de miembros. Si lo hay, este segundo Homer ya no podrá entrar en el club. Si no hay ningún Homer en la lista, significa que es el primero y sí puede pertenecer al club.
+
+En este ejemplo podemos ver además que podemos tener condiciones anidadas dentro de otra condición.
+
+Un aspecto importante a tener en cuenta es que en las condiciones se diferencia entre mayúsculas y minúsculas. Por lo tanto, si el nuevo miembro escribiese su nombre como 'homer' en lugar de 'Homer' podría saltarse nuestros filtros de seguridad.
+
+Existe una solución para esto, y es que podemos transformar en minúscula o mayúscula ambos valores a comparar:
+```
+if new_member.lower() != 'Homer'.lower():
+```
 
 
