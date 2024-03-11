@@ -130,4 +130,25 @@ Existe una solución para esto, y es que podemos transformar en minúscula o may
 if new_member.lower() != 'Homer'.lower():
 ```
 
+# Condicionales compuestos
+
+Los condicionales compuestos consisten en condiciones múltiples dentro de una clave if. La sintáxis consiste en unir las condiciones mediante las palabras clave **and** (ambas condiciones deben cumplirse) u **or** (basta con que se cumpla solo una de las condiciones).
+
+En el siguiente ejemplo tenemos un programa de log-in en el que es necesario que tanto el usuario/email como la contraseña sean correctos.
+Envolvemos la condición or entre paréntesis para que se ejecute primero. Así, basta con que uno entre username y email sean correctos para pasar a la comprobación de la contraseña.
+```
+username = "Bluey"
+email = "bluey@heeler.com"
+password = "heelerbluey"
+
+if (username == "Bluey" or email == "bluey@heeler.com") and password == 'heelerbluey':
+  print("Access Granted")
+else:
+  print("Access Denied")
+```
+```
+Access Granted
+```
+
+
 
