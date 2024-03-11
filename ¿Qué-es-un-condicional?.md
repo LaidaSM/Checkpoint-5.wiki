@@ -11,8 +11,9 @@ temperatura = 13
 if temperatura < 25:
   print("Llévate una chaqueta que refresca")
 ```
-Dado que la condición se cumple, el programa imprimirá el texto. Si el valor de la variable temperatura fuese por ejemplo 30, el programa no imprimiría nada.
 ```
 Llévate una chaqueta que refresca
 ```
+Dado que la condición se cumple, el programa imprimirá el texto. Si el valor de la variable temperatura fuese por ejemplo 30, el programa no imprimiría nada.
+
 
