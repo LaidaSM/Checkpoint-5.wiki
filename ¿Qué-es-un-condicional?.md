@@ -150,5 +150,41 @@ else:
 Access Granted
 ```
 
+# Operador ternario
+
+El operador ternario o ternary operator es una declaración if-else que se define en una sola línea.
+
+Es recomendable usarlo para condiciones cortas, y es especialmente útil para almacenar el output de la condicional en una variable.
+
+Veamos el ejemplo de esta condicional con sintaxis clásica:
+```
+num = 5
+
+if num % 2 == 0:
+  print("Even")
+else:
+  print("Odd")
+
+#Odd
+```
+
+Y este sería el operador ternario equivalente:
+```
+print("Even") if num % 2 == 0 else print("Odd")
+```
+
+Como podréis ver la estructura es la siguiente:
+```
+# [código si se cumple] if [condición] else [código si no se cumple]
+
+```
+
+A continuación podemos ver cómo guardar el resultado en una variable en lugar de imprimirlo, para poder utilizarlo en otro punto del programa:
+```
+result = "Even" if num % 2 == 0 else "Odd"
+
+print(result)
+```
+
 
 
