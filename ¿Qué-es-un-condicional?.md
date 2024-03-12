@@ -192,9 +192,13 @@ Si tu operador ternario es tan largo que comienza a requerir múltiples líneas,
 # Fuentes
 
 Fuentes utilizadas:
+
 Guías Devcamp
+
 https://ellibrodepython.com/if-python
+
 https://www.w3schools.com/python/python_conditions.asp
+
 https://realpython.com/python-in-operator/
 
 
