@@ -189,5 +189,13 @@ print(result)
 
 Si tu operador ternario es tan largo que comienza a requerir múltiples líneas, lo más recomendable será que utilices la sintaxis tradicional. Asimismo, es importante comprobar que el operador ternario sea legible.
 
+# Fuentes
+
+Fuentes utilizadas:
+Guías Devcamp
+https://ellibrodepython.com/if-python
+https://www.w3schools.com/python/python_conditions.asp
+https://realpython.com/python-in-operator/
+
 
 
