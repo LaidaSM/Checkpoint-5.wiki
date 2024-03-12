@@ -185,6 +185,7 @@ result = "Even" if num % 2 == 0 else "Odd"
 
 print(result)
 ```
+**¿Cuando usar el operador ternario?** Si tu operador ternario es tan largo que comienza a requerir múltiples líneas, lo más recomendable será que utilices la sintaxis tradicional.
 
 
 
