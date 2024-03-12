@@ -191,7 +191,7 @@ Si tu operador ternario es tan largo que comienza a requerir múltiples líneas,
 
 # Fuentes
 
-Fuentes utilizadas:
+Agradecimiento a:
 
 Guías Devcamp
 
