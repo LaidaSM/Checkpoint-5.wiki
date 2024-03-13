@@ -1,6 +1,6 @@
 En los enlaces a continuación podrás acceder a la documentación sobre las preguntas planteadas:
 
-[¿Qué es un condicional?](https://github.com/LaidaSM/Checkpoint-5/wiki/%C2%BFQu%C3%A9-es-un-condicional%3F)
+[¿Qué es un condicional?](https://github.com/LaidaSM/Checkpoint-5/wiki/1.-%C2%BFQu%C3%A9-es-una-condicional%3F)
 
 [¿Cuáles son los diferentes tipos de bucles en Python? ¿Por qué son útiles?](https://github.com/LaidaSM/Checkpoint-5/wiki/2.-%C2%BFCu%C3%A1les-son-los-diferentes-tipos-de-bucles-en-python%3F-%C2%BFPor-qu%C3%A9-son-%C3%BAtiles%3F)
 
