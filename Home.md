@@ -8,6 +8,6 @@ En los enlaces a continuación podrás acceder a la documentación sobre las pre
 
 [¿Qué es un argumento en Python?](https://github.com/LaidaSM/Checkpoint-5/wiki/4.-%C2%BFQu%C3%A9-es-un-argumento-en-Python%3F)
 
-[¿Qué es una función Lambda en Python?](https://github.com/LaidaSM/Checkpoint-5/wiki/5.-%C2%BFQu%C3%A9-es-una-funci%C3%B3n-de-Python-Lambda%3F)
+[¿Qué es una función Lambda en Python?](https://github.com/LaidaSM/Checkpoint-5/wiki/5.-%C2%BFQu%C3%A9-es-una-funci%C3%B3n-Lambda-en-Python%3F)
 
 [¿Qué es un paquete pip?](https://github.com/LaidaSM/Checkpoint-5/wiki/5.-%C2%BFQu%C3%A9-es-una-funci%C3%B3n-de-Python-Lambda%3F)
